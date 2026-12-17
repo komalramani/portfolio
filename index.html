@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Komal Ramani – STEAM teaching portfolio</title>
+<meta name="claude:search" content="A teaching portfolio page for a computer science educator, showing hands-on STEAM projects in coding, electronics and 3D design with lesson ideas for each. Visitors read what each project does, the skills it teaches and open the live project links. Clean poster style with a deep blue header band, white project panels and simple drawn illustrations. Also called a project showcase or educator portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f5fa,#070f26);--panel:light-dark(#fff,#0f1d42);--ink:light-dark(#121a2e,#e9edf7);--soft:light-dark(#4a5470,#a9b3cc);--band:#0b1f4b;--acc:#e0115f;--line:light-dark(#dde2ee,#22325e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:#fff;padding:48px 0 56px}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px;align-items:center}
+header h1{font-size:clamp(34px,5vw,52px);font-weight:700}
+header .role{font-size:19px;margin:14px 0 18px;color:#cfd8f2}
+header .role b{color:#fff}
+.contact{display:flex;flex-wrap:wrap;gap:10px}
+.contact a,.contact span{border:1px solid #33497f;border-radius:999px;padding:8px 14px;font-size:15px;text-decoration:none;color:#fff}
+.contact a:hover{background:#16306b}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.skills span{background:#16306b;color:#dfe6fa;border-radius:6px;padding:4px 10px;font-size:14px}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:760px){header .wrap{grid-template-columns:minmax(0,1fr)}.hero{max-width:420px}}
+</style>
+<header>
+<div class="wrap">
+<div>
+<h1>Komal Vihar Ramani</h1>
+<p class="role"><b>PhD in Computer Science</b> · Computer Science and ICT educator · Singapore</p>
+<p style="margin:0 0 20px;color:#cfd8f2;max-width:60ch">Hands-on STEAM projects I designed, built and tested, each written up as a ready-to-teach lesson for upper-primary and lower-secondary students.</p>
+<div class="contact">
+<a href="mailto:komalramani@yahoo.com">komalramani@yahoo.com</a>
+<span>+65 8800 3482</span>
+<a href="https://github.com/komalramani">github.com/komalramani</a>
+</div>
+<div class="skills"><span>Coding</span><span>micro:bit</span><span>Arduino</span><span>Electronics</span><span>3D design</span><span>3D printing</span><span>Python</span><span>Web development</span><span>AI tools</span></div>
+</div>
+<div class="hero" aria-hidden="true">
+<svg viewBox="0 0 420 300">
+<rect x="10" y="40" width="170" height="150" rx="18" fill="#1b2b52"/>
+<rect x="40" y="62" width="110" height="20" rx="10" fill="#38d39f"/>
+<g fill="#ff3b5c"><circle cx="70" cy="112" r="7"/><circle cx="95" cy="112" r="7"/><circle cx="120" cy="112" r="7"/><circle cx="70" cy="137" r="7"/><circle cx="95" cy="137" r="7"/><circle cx="120" cy="137" r="7"/><circle cx="95" cy="162" r="7"/></g>
+<rect x="10" y="190" width="170" height="26" rx="4" fill="#e4b43a"/>
+<rect x="250" y="20" width="70" height="170" rx="16" fill="#1b2b52"/>
+<circle cx="285" cy="58" r="20" fill="#e0115f"/><circle cx="285" cy="105" r="20" fill="#5b4a1c"/><circle cx="285" cy="152" r="20" fill="#1d4d34"/>
+<rect x="279" y="190" width="12" height="60" fill="#33497f"/>
+<rect x="200" y="232" width="200" height="50" rx="12" fill="#d9e8a8"/>
+<circle cx="226" cy="257" r="9" fill="#0b1f4b"/>
+<text x="250" y="267" font-family="Red Hat Display" font-weight="700" font-size="28" fill="#e0115f">Komal</text>
+</svg>
+</div>
+</div>
+</header>
+
+<style>
+main{padding:44px 0 20px}
+.intro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:40px}
+.intro div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.intro b{display:block;font-family:"Red Hat Display";font-size:28px;color:var(--acc)}
+.intro span{color:var(--soft);font-size:15px}
+@media(max-width:700px){.intro{grid-template-columns:minmax(0,1fr)}}
+h2.sec{font-size:clamp(26px,3.4vw,36px);margin:0 0 18px}
+.proj{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px;margin-bottom:22px}
+.proj svg{width:100%;height:auto;background:var(--band);border-radius:14px;display:block}
+.proj h3{font-size:25px;margin-bottom:4px}
+.tag{color:var(--acc);font-weight:700;font-size:14px;margin:0 0 12px}
+.proj p{margin:0 0 12px;max-width:68ch}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:14px 0}
+.cols h4{margin:0 0 6px;font-size:15px;font-family:"Red Hat Display"}
+.cols ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px}
+.cols li{margin-bottom:4px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--acc);color:#fff;font-weight:700;text-decoration:none;margin:6px 10px 0 0}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+@media(max-width:760px){.proj{grid-template-columns:minmax(0,1fr)}.proj svg{max-width:320px}.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="wrap">
+<div class="intro">
+<div><b>3</b><span>STEAM projects built and tested: coding, electronics and 3D design</span></div>
+<div><b>3+ years</b><span>teaching Computer Science and ICT across Grades 5–12</span></div>
+<div><b>PhD</b><span>in Computer Science (data mining), RK University</span></div>
+</div>
+<h2 class="sec">STEAM projects</h2>
+<div id="projects"></div>
+
+<style>
+.sw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:20px}
+.sw a{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px;text-decoration:none;display:block}
+.sw a:hover{border-color:var(--acc)}
+.sw h3{font-size:19px;margin-bottom:6px}
+.sw p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:760px){.sw{grid-template-columns:minmax(0,1fr)}}
+</style>
+<h2 class="sec" style="margin-top:40px">Software I have built</h2>
+<div class="sw">
+<a href="https://komalramani.github.io/teachflow/"><h3>TeachFlow</h3><p>A web app for teachers, built with HTML, CSS and JavaScript.</p></a>
+<a href="https://github.com/komalramani"><h3>kokavi-insights</h3><p>An AI-assisted tool built in Python and FastAPI, deployed on Render.</p></a>
+<a href="https://job-tracker-frontend-heqb.onrender.com"><h3>Job Application Tracker</h3><p>A full-stack web app: React, Node.js and PostgreSQL, with automated tests.</p></a>
+</div>
+</main>
+
+<style>
+footer{background:var(--band);color:#cfd8f2;padding:30px 0;margin-top:30px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer b{color:#fff}
+</style>
+<footer><div class="wrap"><span><b>Komal Vihar Ramani</b> · PhD in Computer Science</span><span>komalramani@yahoo.com · +65 8800 3482</span></div></footer>
+
+<script>
+{
+const art={
+mb:`<svg viewBox="0 0 260 200"><rect x="55" y="25" width="150" height="150" rx="16" fill="#1b2b52"/><rect x="95" y="40" width="70" height="16" rx="8" fill="#38d39f"/><g fill="#ff3b5c"><circle cx="105" cy="82" r="7"/><circle cx="155" cy="82" r="7"/><circle cx="92" cy="100" r="7"/><circle cx="117" cy="100" r="7"/><circle cx="143" cy="100" r="7"/><circle cx="168" cy="100" r="7"/><circle cx="105" cy="120" r="7"/><circle cx="130" cy="120" r="7"/><circle cx="155" cy="120" r="7"/><circle cx="130" cy="140" r="7"/></g><circle cx="38" cy="100" r="14" fill="#33497f"/><text x="33" y="105" fill="#fff" font-size="13" font-weight="700">A</text><circle cx="222" cy="100" r="14" fill="#33497f"/><text x="217" y="105" fill="#fff" font-size="13" font-weight="700">B</text></svg>`,
+tl:`<svg viewBox="0 0 260 200"><rect x="30" y="20" width="62" height="150" rx="14" fill="#1b2b52"/><circle cx="61" cy="55" r="17" fill="#5a1430"/><circle cx="61" cy="95" r="17" fill="#5b4a1c"/><circle cx="61" cy="135" r="17" fill="#38d39f"/><rect x="120" y="70" width="110" height="80" rx="8" fill="#e8ecf5"/><g fill="#c5cbe0">${[0,1,2,3,4,5].map(i=>[0,1,2].map(j=>`<circle cx="${135+i*16}" cy="${88+j*20}" r="3"/>`).join('')).join('')}</g><rect x="150" y="98" width="30" height="10" rx="5" fill="#d9a441"/><circle cx="208" cy="118" r="9" fill="#333"/><path d="M92 55 C110 55 110 90 140 98" stroke="#e0115f" stroke-width="3" fill="none"/><path d="M92 135 C110 135 120 120 150 103" stroke="#e0115f" stroke-width="3" fill="none"/></svg>`,
+kc:`<svg viewBox="0 0 260 200"><rect x="25" y="65" width="210" height="72" rx="12" fill="#d9e8a8"/><rect x="25" y="129" width="210" height="10" rx="5" fill="#a9bb72"/><circle cx="52" cy="101" r="10" fill="#0b1f4b"/><text x="74" y="115" font-family="Red Hat Display" font-weight="700" font-size="40" fill="#e0115f" stroke="#8d0b3c" stroke-width="1">Komal</text></svg>`
+};
+const P=[
+{id:'mb',t:'micro:bit Reaction Timer',tag:'Coding and physical computing · micro:bit MakeCode',
+d:'Press B, wait for a heart to appear after a random delay, then press A as fast as possible. The micro:bit shows your reaction time in milliseconds, and shows a cross if you press too early.',
+skills:['Event handling with button inputs','Variables and Boolean flags','Random numbers and timing','Block coding that converts to JavaScript'],
+lesson:['Level: Primary 5 to Secondary 1','Students record five reaction times, calculate the mean and compare dominant and non-dominant hands','Links coding with data handling and averages in Mathematics'],
+links:[['Open the project','https://makecode.microbit.org/_D9p6XsKeK9ur']]},
+{id:'tl',t:'Arduino Pedestrian Crossing',tag:'Electronics and robotics · Arduino Uno in Tinkercad Circuits',
+d:'A traffic light that stays green until a pedestrian presses the button, then changes to yellow for 2 seconds and red for 5 seconds before returning to green. Wired on a breadboard with three LEDs, 220 Ω resistors and a pushbutton, and programmed in Arduino C++.',
+skills:['Circuits, LED polarity and current-limiting resistors','Digital outputs and a pull-up button input','Timed sequences with delay()','Systematic debugging of wiring faults'],
+lesson:['Level: upper primary to lower secondary','Students build the circuit, then extend it with a countdown or a buzzer','Connects to road safety and real-world system design'],
+links:[['Open in Tinkercad','https://www.tinkercad.com/things/5X5EytTQQR6-pedestrian-crossing-traffic-light?sharecode=w0cKT8clPWqeAlWpnu2bGVVJd3fRfqd3quuprwr1fLE']]},
+{id:'kc',t:'3D-Printable Name Keychain',tag:'3D design and printing · Tinkercad 3D',
+d:'A personalised keychain with a rounded base, raised lettering and a keyring hole, built by combining solid and hole shapes and exported as a print-ready STL file.',
+skills:['Working to exact measurements in millimetres','Solid and hole shapes, alignment and grouping','Designing for printability, such as leaving material around holes','Exporting STL files for 3D printing'],
+lesson:['Level: upper primary','A first 3D design lesson that ends with each student holding a printed object','Builds spatial reasoning and measurement skills'],
+links:[['Open in Tinkercad','https://www.tinkercad.com/things/as884nqLRTa-name-keychain?sharecode=jtUqszoSgNvtLdX92-0ZSCMgViCGj1QOiN_e2JldA0o']]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('projects').innerHTML=P.map(p=>`<article class="proj"><div>${art[p.id]}</div><div><h3>${esc(p.t)}</h3><p class="tag">${esc(p.tag)}</p><p>${esc(p.d)}</p><div class="cols"><div><h4>What it teaches</h4><ul>${p.skills.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div><div><h4>How I use it in class</h4><ul>${p.lesson.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></div></div>${p.links.map(([l,u],i)=>`<a class="btn${i?' alt':''}" href="${esc(u)}">${esc(l)}</a>`).join('')}</div></article>`).join('');
+}
+</script>
+</body>
+</html>
